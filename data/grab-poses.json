@@ -1,0 +1,31 @@
+{
+    "format": "animation-maker-grab-poses",
+    "version": 1,
+    "note": "Grab pose library. rotation: wrist relative to the surface basis (knuckles into the surface, palm toward world up), xyzw. Readable alternative: approach, twist, roll in degrees. curls: thumb to pinky, 0 closed, 1 open, 2 stretched.",
+    "poses": [
+        {"name": "Lever handle", "description": "Overhand wrap around a horizontal lever or door handle.",
+         "approach": 20, "twist": 0, "roll": 0, "curls": [0.35, 0.2, 0.2, 0.2, 0.25]},
+        {"name": "Vertical bar", "description": "Fist around a vertical pull bar or rail.",
+         "approach": 0, "twist": 90, "roll": 0, "curls": [0.3, 0.15, 0.15, 0.15, 0.2]},
+        {"name": "Horizontal bar", "description": "Tight fist around a horizontal bar or crossbar.",
+         "approach": 0, "twist": 0, "roll": 0, "curls": [0.3, 0.12, 0.12, 0.12, 0.15]},
+        {"name": "Round knob", "description": "Open claw around a round door knob or dial.",
+         "approach": 0, "twist": 0, "roll": 0, "curls": [0.55, 0.5, 0.5, 0.5, 0.55]},
+        {"name": "Flat palm", "description": "Palm flat on the surface, fingers up: push plates, panels, doors.",
+         "approach": -90, "twist": 0, "roll": 0, "curls": [1.1, 1.05, 1.05, 1.05, 1.05]},
+        {"name": "Flat palm sideways", "description": "Palm flat on the surface, fingers pointing sideways.",
+         "approach": -90, "twist": 90, "roll": 0, "curls": [1.1, 1.05, 1.05, 1.05, 1.05]},
+        {"name": "Door edge", "description": "Fingers hooked round a door or lid edge, thumb on the face.",
+         "approach": -60, "twist": 90, "roll": 0, "curls": [1.0, 0.45, 0.45, 0.45, 0.5]},
+        {"name": "Lid lip", "description": "Fingertips hooked under a lip to lift a lid or flap.",
+         "approach": 30, "twist": 0, "roll": 0, "curls": [1.0, 0.4, 0.4, 0.4, 0.45]},
+        {"name": "Pinch", "description": "Thumb and index pinch a small tab, the other fingers open.",
+         "approach": 10, "twist": 0, "roll": 0, "curls": [0.45, 0.4, 1.3, 1.4, 1.4]},
+        {"name": "Valve wheel", "description": "Grip on the rim of a valve or wheel.",
+         "approach": 0, "twist": 90, "roll": 0, "curls": [0.25, 0.25, 0.25, 0.25, 0.3]},
+        {"name": "Underhand lift", "description": "Palm up, fingers hooked under an edge to lift a lid or hatch.",
+         "approach": 20, "twist": 0, "roll": 180, "curls": [0.6, 0.35, 0.35, 0.35, 0.4]},
+        {"name": "Drawer pull", "description": "Index and middle hooked in a small pull or recessed handle.",
+         "approach": 10, "twist": 0, "roll": 0, "curls": [0.9, 0.3, 0.3, 0.75, 0.8]}
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "animation-maker": {
+      "command": "python",
+      "args": ["<Animation Maker folder>/mcp/server.py"],
+      "env": {
+        "PYTHONPYCACHEPREFIX": "<Animation Maker folder>/local/pycache",
+        "TEMP": "<Animation Maker folder>/local/tmp",
+        "TMP": "<Animation Maker folder>/local/tmp"
+      }
+    }
+  }
+}
